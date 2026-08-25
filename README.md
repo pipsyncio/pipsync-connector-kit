@@ -194,6 +194,12 @@ See [`GOVERNANCE.md`](GOVERNANCE.md) for promotion, revocation, naming, and clai
 
 Report vulnerabilities privately as described in [`SECURITY.md`](SECURITY.md).
 
+## Continue with PipSync
+
+The kit proves a connector's normalization contract, not hosted compatibility.
+For supported source and broker combinations, use the
+[PipSync integration directory](https://pipsync.io/en/integrations?utm_source=github&utm_medium=repository&utm_campaign=developer-tools&utm_content=pipsync-connector-kit).
+
 ## License
 
 Apache-2.0. See [`LICENSE`](LICENSE).

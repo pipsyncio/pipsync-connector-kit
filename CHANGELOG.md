@@ -4,6 +4,10 @@ All notable changes are documented here. The format follows [Keep a Changelog](h
 
 ## [Unreleased]
 
+### Added
+
+- Added a supported-integration handoff after local connector conformance.
+
 ## [1.0.0] - 2026-08-25
 
 ### Added
